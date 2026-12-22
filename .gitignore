@@ -1,4 +1,4 @@
-# 2020 June 3
+# 2026 December 3
 # https://github.com/bevry/base
 
 # System Files
@@ -34,6 +34,12 @@ bower_components/
 node_modules/
 .next/
 
+# Agent State
+.crush/
+.zcode/
+.codewhale/
+.kilo/
+
 # -------------------------------------
 # CDN Inclusions, Git Exclusions
 
@@ -54,4 +60,4 @@ docs/
 # =====================================
 # CUSTOM
 
-# None
+.now
